@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+.DS_Store?
+
+# 忽略所有 .pem 证书文件
+*.pem
+
+# 忽略所有 .png 图片文件
+*.png
